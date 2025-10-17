@@ -1,0 +1,12 @@
+{
+  "name": "vt-custom-theme",
+  "version": "1.0.0",
+  "description": "VentureTech Solutions WordPress Theme",
+  "scripts": {
+    "build": "tailwindcss -i ./src/css/tailwind.css -o ./assets/css/style.css --watch",
+    "build-prod": "tailwindcss -i ./src/css/tailwind.css -o ./assets/css/style.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
