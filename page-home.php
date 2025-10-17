@@ -46,11 +46,10 @@ get_header(); ?>
                 
                 <!-- Right Content - Hero Image -->
                 <div class="relative">
-                    <div class="bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl p-8 h-96 lg:h-[500px] flex items-center justify-center">
-                        <div class="text-center">
-                            <i class="fas fa-hand-pointing-up text-6xl text-white mb-4"></i>
-                            <div class="text-white text-lg font-semibold">Guiding Your Success</div>
-                        </div>
+                    <div class="rounded-2xl overflow-hidden h-96 lg:h-[500px]">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/shutterstock_2437554181 1.png" 
+                             alt="VentureTech Solutions - Excellence in Recruitment" 
+                             class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>

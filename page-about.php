@@ -48,15 +48,10 @@ get_header(); ?>
                         </div>
                     </div>
                 </div>
-                <div class="bg-vt-card rounded-2xl p-8">
-                    <div class="text-center">
-                        <i class="fas fa-award text-6xl text-blue-400 mb-6"></i>
-                        <h3 class="text-2xl font-bold mb-4">Excellence in Recruitment</h3>
-                        <p class="text-slate-300">
-                            Our commitment to quality and personalized service has made us 
-                            a trusted partner for companies and professionals alike.
-                        </p>
-                    </div>
+                <div class="rounded-2xl overflow-hidden">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/images/shutterstock_2256482287 3.png" 
+                         alt="Excellence in Recruitment" 
+                         class="w-full h-full object-cover">
                 </div>
             </div>
         </div>

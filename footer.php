@@ -3,10 +3,10 @@
         <div class="text-center">
             <!-- Logo -->
             <div class="mb-8">
-                <div class="flex items-center justify-center space-x-2 mb-4">
-                    <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center">
-                        <span class="text-white font-bold text-lg">V</span>
-                    </div>
+                <div class="flex items-center justify-center space-x-3 mb-4">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/images/logo.vt.white 2.png" 
+                         alt="VentureTech Solutions Logo" 
+                         class="h-10 w-auto">
                     <span class="text-white font-bold text-lg">VENTURETECH SOLUTIONS</span>
                 </div>
             </div>

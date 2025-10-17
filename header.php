@@ -14,11 +14,11 @@
         <div class="flex items-center justify-between h-16">
             <!-- Logo -->
             <div class="flex items-center">
-                <a href="<?php echo esc_url(home_url('/')); ?>" class="flex items-center space-x-2">
-                    <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center">
-                        <span class="text-white font-bold text-lg">V</span>
-                    </div>
-                    <span class="text-white font-bold text-lg">VENTURETECH SOLUTIONS</span>
+                <a href="<?php echo esc_url(home_url('/')); ?>" class="flex items-center space-x-3">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/images/logo.vt.white 2.png" 
+                         alt="VentureTech Solutions Logo" 
+                         class="h-10 w-auto">
+                    <span class="text-white font-bold text-lg hidden sm:inline">VENTURETECH SOLUTIONS</span>
                 </a>
             </div>
             

@@ -50,13 +50,10 @@ get_header(); ?>
                         </li>
                     </ul>
                 </div>
-                <div class="bg-vt-card rounded-2xl p-8">
-                    <div class="text-center">
-                        <i class="fas fa-microchip text-6xl text-blue-400 mb-6"></i>
-                        <h3 class="text-2xl font-bold mb-4">Ready to Connect?</h3>
-                        <p class="text-slate-300 mb-6">Let us help you find your next IT professional</p>
-                        <a href="#" class="btn-primary">Get Started</a>
-                    </div>
+                <div class="rounded-2xl overflow-hidden">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/images/shutterstock_2360731135 1.png" 
+                         alt="IT Specialties" 
+                         class="w-full h-full object-cover">
                 </div>
             </div>
         </div>
@@ -67,13 +64,10 @@ get_header(); ?>
         <div class="container mx-auto px-4">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div class="order-2 lg:order-1">
-                    <div class="bg-vt-card rounded-2xl p-8">
-                        <div class="text-center">
-                            <i class="fas fa-chart-line text-6xl text-blue-400 mb-6"></i>
-                            <h3 class="text-2xl font-bold mb-4">Grow Your Business</h3>
-                            <p class="text-slate-300 mb-6">Find the marketing talent to drive your growth</p>
-                            <a href="#" class="btn-primary">Get Started</a>
-                        </div>
+                    <div class="rounded-2xl overflow-hidden">
+                        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/shutterstock_2256482287 2.png" 
+                             alt="Digital Marketing" 
+                             class="w-full h-full object-cover">
                     </div>
                 </div>
                 <div class="order-1 lg:order-2">
