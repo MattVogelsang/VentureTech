@@ -1,4 +1,4 @@
-// Mobile menu toggle
+// Mobile menu toggle and cookie notice
 document.addEventListener('DOMContentLoaded', function() {
     const mobileMenuButton = document.getElementById('mobile-menu-button');
     const mobileMenu = document.getElementById('mobile-menu');
@@ -23,4 +23,36 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         });
     });
+    
+    // Cookie notice functionality
+    const cookieNotice = document.querySelector('.cookie-notice');
+    const acceptEssentialBtn = document.querySelector('.accept-essential');
+    const acceptAllBtn = document.querySelector('.accept-all');
+    
+    // Check if cookies were already accepted
+    if (localStorage.getItem('cookiesAccepted')) {
+        if (cookieNotice) {
+            cookieNotice.style.display = 'none';
+        }
+    }
+    
+    // Handle accept essential cookies
+    if (acceptEssentialBtn) {
+        acceptEssentialBtn.addEventListener('click', function() {
+            localStorage.setItem('cookiesAccepted', 'essential');
+            if (cookieNotice) {
+                cookieNotice.style.display = 'none';
+            }
+        });
+    }
+    
+    // Handle accept all cookies
+    if (acceptAllBtn) {
+        acceptAllBtn.addEventListener('click', function() {
+            localStorage.setItem('cookiesAccepted', 'all');
+            if (cookieNotice) {
+                cookieNotice.style.display = 'none';
+            }
+        });
+    }
 });
