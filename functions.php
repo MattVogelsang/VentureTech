@@ -10,7 +10,10 @@ if (!defined('ABSPATH')) {
 
 // Theme setup
 function vt_theme_setup() {
-    // Add theme support
+    // Add theme support for block theme
+    add_theme_support('wp-block-styles');
+    add_theme_support('align-wide');
+    add_theme_support('editor-styles');
     add_theme_support('title-tag');
     add_theme_support('post-thumbnails');
     add_theme_support('html5', array(
@@ -43,6 +46,9 @@ function vt_enqueue_scripts() {
     
     // Enqueue custom JavaScript
     wp_enqueue_script('vt-main', get_template_directory_uri() . '/assets/js/main.js', array(), '1.0.0', true);
+    
+    // Add editor styles
+    add_editor_style('assets/css/style.css');
 }
 add_action('wp_enqueue_scripts', 'vt_enqueue_scripts');
 
