@@ -72,8 +72,8 @@ get_header(); ?>
                         </div>
                         <h3 class="text-2xl font-bold mb-4">IT Specialties</h3>
                         <p class="text-slate-300 mb-6">
-                            Expert recruitment for technology roles including software development, 
-                            cybersecurity, and IT infrastructure.
+                            We manage IT infrastructure and services for businesses, ensuring 
+                            seamless technology operations and support.
                         </p>
                         <a href="#" class="text-blue-400 hover:text-blue-300 transition-colors">
                             Learn More →
@@ -89,8 +89,8 @@ get_header(); ?>
                         </div>
                         <h3 class="text-2xl font-bold mb-4">Digital Marketing</h3>
                         <p class="text-slate-300 mb-6">
-                            Connect with top digital marketing professionals to grow your brand 
-                            and drive online success.
+                            We focus on creating responsive designs and increasing conversion 
+                            rates through strategic digital marketing approaches.
                         </p>
                         <a href="#" class="text-blue-400 hover:text-blue-300 transition-colors">
                             Learn More →
@@ -106,8 +106,8 @@ get_header(); ?>
                         </div>
                         <h3 class="text-2xl font-bold mb-4">Career Opportunities</h3>
                         <p class="text-slate-300 mb-6">
-                            Discover exciting career opportunities with leading companies 
-                            across various industries.
+                            Our recruitment methodology focuses on connecting professionals 
+                            with companies through personalized matching processes.
                         </p>
                         <a href="#" class="text-blue-400 hover:text-blue-300 transition-colors">
                             Learn More →

@@ -15,6 +15,7 @@ module.exports = {
         'vt-dark': '#0f172a',
         'vt-blue': '#0066ff',
         'vt-card': '#1a1a2e',
+        'vt-accent': '#60a5fa',
       }
     },
   },
